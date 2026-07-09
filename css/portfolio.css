@@ -1,0 +1,86 @@
+.portfolio-section .second-heading {
+  font-size: 36px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.portfolio-section .portfolio-heading {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.portfolio-section .portfolio-info {
+  line-height: 1.5;
+  color: #434455;
+}
+
+.list-three {
+  list-style: none;
+  display: flex;
+  gap: 48px 24px;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+.img-train {
+  width: 300px;
+  height: 300px;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.img-train img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.portfolio-section {
+  letter-spacing: 0.02em;
+  padding: 120px 141px;
+}
+
+.portfolio-description {
+  border-bottom: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
+  border-left: 1px solid #e7e9fc;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 32px 16px;
+}
+
+.img-port {
+  display: block;
+}
+
+.container-portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+.galery-item {
+  position: relative;
+  width: 360px;
+  overflow: hidden;
+}
+
+.fone-info {
+  background-color: #4d5ae5;
+  height: 300px;
+  color: #f4f4fd;
+  position: absolute;
+  top: 0;
+  transform: translateY(-100%);
+  transition: transform 250ms ease-in-out;
+  padding: 40px 32px;
+  height: 300px;
+  min-height: 240px;
+  max-height: 300px;
+}
+
+.galery-item:hover .fone-info {
+  transform: translateY(0);
+}

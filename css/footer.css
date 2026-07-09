@@ -1,0 +1,48 @@
+.footer-part .footer-info {
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  margin: 0px;
+}
+.logo.footer {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0;
+}
+
+.footer-part {
+  background-color: #2e2f42;
+  color: #f4f4fd;
+  padding: 100px;
+}
+
+.container-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 264px;
+}
+
+.finish-link {
+  margin-bottom: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+}
+
+.inst-links {
+  width: 208px;
+}
+
+.footer-part .container {
+  display: flex;
+  gap: 120px;
+}
+
+.inst-links .social-icon {
+  gap: 16px;
+}
+
+.inst-links .social-linking:hover {
+  background-color: #31d0aa;
+}
