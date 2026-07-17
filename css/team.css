@@ -82,3 +82,11 @@
 .social-linking:hover {
   background-color: #404bbf;
 }
+
+.social-linking:focus {
+  background-color: #404bbf;
+}
+
+.social-icon svg {
+  fill: #f4f4fd
+}

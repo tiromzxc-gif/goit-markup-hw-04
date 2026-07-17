@@ -29,25 +29,24 @@
   font-style: normal;
 }
 
-.contacts a:hover {
+.cont-items:hover {
   color: #404bbf;
 }
 
-.contacts a:focus {
+.cont-items:focus {
   color: #404bbf;
 }
 
-.menu a:hover {
+.head-items:hover {
   color: #404bbf;
 }
 
-.menu a:focus {
+.head-items:focus {
   color: #404bbf;
 }
 
-.menu a:active {
+.head-items:active {
   color: #404bbf;
-  text-decoration: underline;
 }
 
 .main-header {
@@ -59,7 +58,8 @@
 
 .menu {
   display: flex;
-  gap: 40px;
+  gap: 40px; 
+  transition: color 250ms ease-in-out;
 }
 
 .contacts-list {
@@ -79,6 +79,19 @@
   border-radius: 2px;
   background-color: #404bbf;
   display: block;
-  position: relative;
-  top: 19px;
+  position: absolute;
+  bottom: 0;
+}
+
+.current { 
+ color: #404bbf; 
+ position: relative;
+} 
+
+.head-items {
+  transition: color 250ms ease-in-out;
+}
+
+.cont-items { 
+  transition: color 250ms ease-in-out
 }

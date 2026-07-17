@@ -39,6 +39,10 @@
   background-color: #31d0aa;
 }
 
+.inst-links .social-linking:focus {
+  background-color: #31d0aa;
+}
+
 .soc-med {
   font-weight: 500;
   font-size: 16px;

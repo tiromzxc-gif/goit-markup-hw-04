@@ -1,14 +1,16 @@
 .hero-main {
-  color: #ffffff;
-  background-color: #2e2f42;
-  background-image:
+  width: 1440px; 
+   padding: 188px 141px; 
+   margin: 0 auto;
+   background-color: #2e2f42;
+   color: #ffffff;
+   background-image:
     linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
     url("../images/hero-bg.jpg");
-  padding: 188px 141px;
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 1440px;
-}
+  background-size: cover;
+} 
 
 .hero-main .hero-tittle {
   text-align: center;
@@ -32,14 +34,16 @@
   border: none;
   border-radius: 4px;
   transition:
-    background-color 250ms ease-in-out,
-    box-shadow 250ms ease-in-out;
+    background-color 250ms ease-in-out;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+    
+
 }
 
 .button-first:hover {
   background-color: #404bbf;
   cursor: pointer;
-  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  
 }
 
 .button-first:focus {
