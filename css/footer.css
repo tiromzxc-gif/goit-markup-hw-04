@@ -19,7 +19,8 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  width: 264px;
+  width: 264px; 
+  margin-right: 120px;
 }
 
 .inst-links {
@@ -28,7 +29,7 @@
 
 .footer-part .container {
   display: flex;
-  gap: 120px;
+  
 }
 
 .inst-links .social-icon {
